@@ -1,0 +1,85 @@
+/* Fondo de la página */
+body {
+    background-color: #0d0d0d; /* negro oscuro */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+/* Contenedor del formulario */
+.form-container {
+    background: rgba(255, 255, 255, 0.1); /* translúcido */
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0, 255, 255, 0.3); /* brillo azul */
+    width: 320px;
+    text-align: center;
+}
+
+/* Título */
+h2 {
+    color: #fff; /* blanco */
+    margin-bottom: 20px;
+}
+
+/* Inputs */
+.input-box {
+    position: relative;
+    margin: 20px 0;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 12px 15px;
+    background: none;
+    outline: none;
+    color: #fff; /* texto blanco */
+    font-size: 18px;
+    border: none;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.5); /* línea inferior blanca translúcida */
+}
+
+/* Efecto al enfocar input */
+.input-box input:focus {
+    border-color: #00ffff; /* azul-cian */
+}
+
+/* Label flotante */
+.input-box span {
+    position: absolute;
+    top: 50%;
+    left: 15px;
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 16px;
+    pointer-events: none;
+    transform: translateY(-50%);
+    transition: 0.3s;
+}
+
+/* Animación label cuando escribes */
+.input-box input:focus + span,
+.input-box input:valid + span {
+    top: 5px;
+    font-size: 12px;
+    color: #00ffff; /* azul-cian */
+}
+
+/* Botón login */
+.submit-btn {
+    background: linear-gradient(90deg, #00ffff, #00ff80); /* azul a verde */
+    border: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    color: #000; /* texto negro */
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+.submit-btn:hover {
+    background: linear-gradient(90deg, #00ff80, #00ffff); /* invertido al pasar el mouse */
+    box-shadow: 0 5px 15px rgba(0, 255, 255, 0.5); /* brillo azul */
+}

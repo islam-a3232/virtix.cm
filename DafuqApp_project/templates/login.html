@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/script.js" defer></script>
+
+<meta charset="UTF-8">
+<title>Login</title>
+
+body {
+    background-color: #0d0d0d;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* CONTENEDOR */
+.form-container {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0, 255, 255, 0.3);
+    width: 320px;
+    text-align: center;
+}
+
+/* TITULO */
+h2 {
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+/* INPUTS */
+.input-box {
+    position: relative;
+    margin: 20px 0;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 12px 15px;
+    background: none;
+    outline: none;
+    color: #fff;
+    font-size: 18px;
+    border: none;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.5);
+}
+
+/* EFECTO FOCUS */
+.input-box input:focus {
+    border-color: #00ffff;
+}
+
+/* LABEL */
+.input-box span {
+    position: absolute;
+    top: 50%;
+    left: 15px;
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 16px;
+    pointer-events: none;
+    transform: translateY(-50%);
+    transition: 0.3s;
+}
+
+/* ANIMACION LABEL */
+.input-box input:focus + span,
+.input-box input:valid + span {
+    top: 5px;
+    font-size: 12px;
+    color: #00ffff;
+}
+
+/* BOTON */
+.submit-btn {
+    background: linear-gradient(90deg, #00ffff, #00ff80);
+    border: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+.submit-btn:hover {
+    background: linear-gradient(90deg, #00ff80, #00ffff);
+    box-shadow: 0 5px 15px rgba(0, 255, 255, 0.5);
+}
+</style>
+
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Login</h2>
+
+    <div class="input-box">
+        <input type="text" required>
+        <span>Username</span>
+    </div>
+
+    <div class="input-box">
+        <input type="password" required>
+        <span>Password</span>
+    </div>
+
+    <button class="submit-btn">Login</button>
+</div>
+
+</body>
+</html>
